@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>浜田高校オープンスクール参加者募集中！</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;700&family=M+PLUS+Rounded+1c:wght@400;700&display=swap');
+        body {
+            font-family: 'M PLUS Rounded 1c', sans-serif;
+            background-color: #e0f2fe;
+            color: #1a202c;
+            line-height: 1.6;
+            background-image: url('data:image/svg+xml;utf8,<svg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="40" fill="%23bde0fe" opacity="0.5"/></svg>');
+            background-size: 50px 50px;
+        }
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        h1, h2, h3 {
+            font-family: 'Fredoka', sans-serif;
+            font-weight: 700;
+        }
+        .card {
+            background-color: #fff;
+            border-radius: 20px;
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            position: relative;
+            z-index: 10;
+        }
+        .neon-card {
+            background-color: #1f2937;
+            border-radius: 20px;
+            box-shadow: 0 0 15px rgba(255, 0, 255, 0.5);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            position: relative;
+            z-index: 10;
+            border: 2px solid #ff00ff;
+        }
+        .neon-card-text {
+            color: #f3f4f6;
+        }
+        .neon-card-heading {
+            color: #ff00ff;
+        }
+        .card-content {
+            position: relative;
+            z-index: 1;
+        }
+        h1 {
+            color: #007bff;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+        .btn {
+            background-color: #ff00ff;
+            color: #fff;
+            padding: 0.75rem 2rem;
+            border-radius: 9999px;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff;
+        }
+        .btn:hover {
+            background-color: #d83f87;
+            transform: translateY(-2px);
+            box-shadow: 0 0 15px #d83f87, 0 0 30px #d83f87;
+        }
+        .bus-info {
+            background-color: #ffd700;
+            color: #8b4513;
+            padding: 1rem;
+            border-radius: 12px;
+            text-align: center;
+            border: 2px dashed #ffa500;
+        }
+        .schedule-list li {
+            position: relative;
+            padding-left: 2.5rem;
+            border-left: 4px solid #ff69b4;
+            margin-left: 1rem;
+        }
+        .schedule-list li::before {
+            content: '';
+            position: absolute;
+            left: -12px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 20px;
+            height: 20px;
+            background-color: #ff69b4;
+            border-radius: 50%;
+            border: 3px solid #fff;
+        }
+        @media (max-width: 768px) {
+            .container {
+                padding: 1rem;
+            }
+            .card {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body class="bg-blue-100 text-gray-800 leading-relaxed p-4 md:p-8">
+
+    <div class="container">
+        <!-- Main Title -->
+        <header class="text-center mb-8">
+            <h1 class="text-3xl md:text-5xl font-extrabold my-4 animate-pulse text-blue-700">
+                浜田高校オープンスクール参加者募集中！
+            </h1>
+            <p class="text-lg md:text-xl text-blue-500 font-bold">
+                浜田高校で、未来の自分を見つけよう！
+            </p>
+        </header>
+
+        <!-- Image Gallery Section -->
+        <div class="card">
+            <div class="card-content text-center">
+                <h2 class="text-2xl md:text-3xl font-bold mb-4">
+                    オープンスクールでの一日
+                </h2>
+                <p class="text-gray-600 mb-4">
+                    浜田高校の校舎や春の様子をご覧ください
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <!-- 校舎と桜の写真（Image 1）-->
+                    <img src="assets/hamada_school_sakura.jpg" alt="浜田高校 校舎と桜" class="aspect-video rounded-xl object-cover shadow-md">
+                </div>
+            </div>
+        </div>
+
+        <!-- Schedule Section -->
+        <div class="card">
+            <div class="card-content">
+                <h2 class="text-2xl md:text-3xl font-bold mb-4">オープンスクールの一日</h2>
+                <ol class="schedule-list space-y-4 text-lg">
+                    <li class="p-4 bg-yellow-100 rounded-xl">
+                        <span class="font-bold text-pink-500">9:30 -</span> <span class="text-blue-900">受付開始</span><br>
+                        体育館入り口で受付を行います。
+                    </li>
+                    <li class="p-4 bg-yellow-100 rounded-xl">
+                        <span class="font-bold text-pink-500">10:00 -</span> <span class="text-blue-900">開会式・学校紹介</span><br>
+                        校長先生のお話、学校の特色や行事について紹介します。
+                    </li>
+                    <li class="p-4 bg-yellow-100 rounded-xl">
+                        <span class="font-bold text-pink-500">10:40 -</span> <span class="text-blue-900">体験授業</span><br>
+                        興味のある授業を体験してみよう！理科実験や美術、プログラミングなど楽しい授業がいっぱい！
+                    </li>
+                    <li class="p-4 bg-yellow-100 rounded-xl">
+                        <span class="font-bold text-pink-500">11:50 -</span> <span class="text-blue-900">部活動見学</span><br>
+                        憧れの先輩たちの部活動を間近で見てみよう。
+                    </li>
+                    <li class="p-4 bg-yellow-100 rounded-xl">
+                        <span class="font-bold text-pink-500">12:30 -</span> <span class="text-blue-900">個別相談会</span><br>
+                        先生や在校生に何でも質問できる時間です。進路や学校生活の不安を解消しましょう。
+                    </li>
+                    <li class="p-4 bg-yellow-100 rounded-xl">
+                        <span class="font-bold text-pink-500">13:00 -</span> <span class="text-blue-900">終了</span><br>
+                        今後の日程などをご案内し、解散となります。
+                    </li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- Map Section -->
+        <div class="card">
+            <div class="card-content text-center">
+                <h2 class="text-2xl md:text-3xl font-bold mb-4">
+                    浜田駅から浜田高校までの行き方
+                </h2>
+                <div class="bg-white rounded-xl shadow-lg p-4">
+                    <!-- 地図画像（Image 4）-->
+                    <img src="map_hamada.jpg" alt="浜田高校へのアクセス地図" class="aspect-video rounded-xl object-contain shadow-md mb-4">
+                    <p class="text-gray-600 text-sm">
+                        ※上記イラストはイメージです。詳細は公式サイトの地図をご確認ください。
+                    </p>
+                </div>
+                <div class="bus-info mt-6">
+                    <p class="font-bold text-lg">
+                        当日は浜田駅から無料送迎バスが出ます！
+                    </p>
+                    <p>
+                        詳細は後日、公式サイトにてお知らせします。
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- What to Bring Section -->
+        <div class="card">
+            <div class="card-content">
+                <h2 class="text-2xl md:text-3xl font-bold mb-4">準備するもの</h2>
+                <ul class="list-disc list-inside space-y-2 text-lg text-gray-800">
+                    <li>上履き</li>
+                    <li>筆記用具</li>
+                    <li>メモ帳</li>
+                    <li>（必要であれば）飲み物、タオルなど</li>
+                </ul>
+                <p class="text-gray-600 mt-4">
+                    ※動きやすい服装でご参加ください。
+                </p>
+            </div>
+        </div>
+
+        <!-- Application Form Section -->
+        <div class="neon-card text-center">
+            <div class="card-content">
+                <h2 class="text-2xl md:text-3xl font-bold mb-4 neon-card-heading">お申し込みはこちら！</h2>
+                <p class="text-gray-300 mb-4 neon-card-text">
+                    以下のボタンから簡単にお申し込みいただけます。
+                </p>
+                <a href="#" class="btn inline-block font-bold">
+                    お申し込みフォームへGO！
+                </a>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="text-center mt-8 text-sm text-gray-600">
+            &copy; 2024 浜田高校オープンスクール
+        </footer>
+    </div>
+
+</body>
+</html>
